@@ -1,0 +1,6 @@
+# Firebase Admin SDK private key (excluded for security)
+serviceAccountKey.json
+
+# Python cache
+__pycache__/
+*.pyc
